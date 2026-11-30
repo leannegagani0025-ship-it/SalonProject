@@ -1,0 +1,7 @@
+<?php
+require_once __DIR__.'/_bootstrap.php'; admin_required();
+$q=trim($_GET['q']??'');$sql="SELECT user_id,first_name,last_name,email,phone FROM user_info WHERE role='customer'";
+if($q!==''){$safe=$conn->real_escape_string($q);$sql.=" AND (first_name LIKE '%$safe%' OR last_name LIKE '%$safe%' OR email LIKE '%$safe%' OR phone LIKE '%$safe%')";}
+$sql.=' ORDER BY user_id DESC';$rows=[];$res=$conn->query($sql);if($res)while($r=$res->fetch_assoc())$rows[]=$r;
+admin_header('Customers','Customers');
+?><section class="panel"><div class="panel-head"><div><h2>Customer Management</h2><p class="muted">Registered customers and their contact information.</p></div><span class="status status-active"><?=count($rows)?> shown</span></div><form class="filters"><input name="q" value="<?=ah($q)?>" placeholder="Search name, email, or phone"><button class="button pink">Search</button><a class="button light" href="customers.php">Reset</a></form><div class="table-wrap"><table><thead><tr><th>Customer ID</th><th>Name</th><th>Email</th><th>Phone</th></tr></thead><tbody><?php if(!$rows):?><tr><td colspan="4" class="empty">No customers found.</td></tr><?php else:foreach($rows as $r):?><tr><td>CUS-<?=str_pad((string)$r['user_id'],4,'0',STR_PAD_LEFT)?></td><td><b><?=ah(trim($r['first_name'].' '.$r['last_name']))?></b></td><td><?=ah($r['email'])?></td><td><?=ah($r['phone']?:'Not provided')?></td></tr><?php endforeach;endif;?></tbody></table></div></section><?php admin_footer(); ?>

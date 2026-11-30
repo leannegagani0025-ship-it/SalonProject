@@ -1,0 +1,66 @@
+/* About and Contact pages: matched to the Salon Project shared layout */
+.content-page { background:#fffdfa; }
+.about-page-hero { background-image:url('image1.jpg'); background-position:center 48%; }
+.contact-page-hero { background-image:url('image2.jpg'); background-position:center 52%; }
+.about-intro { align-items:center; padding-top:54px; padding-bottom:54px; }
+.about-image-wrap { overflow:hidden; border-radius:8px; background:#eee4df; }
+.about-image-wrap img { display:block; width:100%; height:420px; object-fit:cover; }
+.about-intro-copy .eyebrow,.about-section-heading .eyebrow,.about-philosophy-copy .eyebrow,.contact-details .eyebrow,.contact-map-heading .eyebrow { color:#a86f78; letter-spacing:1.7px; font-size:10px; font-weight:700; margin-bottom:10px; }
+.about-intro-copy h2,.about-section-heading h2,.about-philosophy-copy h2,.contact-details h2,.contact-map-heading h2 { color:#3b2b2a; font:500 clamp(28px,3vw,38px)/1.18 var(--serif); margin:0 0 16px; }
+.about-intro-copy p:not(.eyebrow) { color:#77716f; line-height:1.85; font-size:13px; }
+.about-intro-copy .button { margin-top:8px; }
+.about-values-section { background:#f7eeeb; padding:44px 6.5% 50px; }
+.about-section-heading { text-align:center; margin:0 auto 24px; }
+.about-section-heading h2 { font-size:31px; margin-bottom:0; }
+.about-values { width:min(1120px,100%); margin:0 auto; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.about-values article { padding:25px 22px; background:#fffdfa; border:1px solid #eee1dd; border-radius:8px; text-align:center; }
+.about-values article>span { display:inline-grid; place-items:center; width:46px; height:46px; border-radius:50%; background:#f5e6e5; color:#9e6872; font-size:25px; margin-bottom:12px; }
+.about-values h3 { font:500 20px var(--serif); color:#3b2b2a; margin:0 0 8px; }
+.about-values p { color:#77716f; font-size:12px; line-height:1.7; margin:0; }
+.about-philosophy { display:grid; grid-template-columns:1fr 1fr; gap:45px; align-items:center; width:min(1120px,86%); margin:0 auto; padding:58px 0; }
+.about-philosophy-copy h2 { font-size:clamp(30px,3vw,40px); font-style:italic; line-height:1.25; }
+.about-philosophy-copy>p:last-child { color:#a56c77; font-size:13px; margin-bottom:0; }
+.about-philosophy-image { border-radius:8px; overflow:hidden; }
+.about-philosophy-image img { display:block; width:100%; height:310px; object-fit:cover; }
+.about-bottom-cta { margin-top:0; }
+.contact-page-hero { min-height:230px; }
+.contact-main-layout { align-items:start; padding-top:48px; padding-bottom:52px; }
+.contact-details h2 { margin-bottom:12px; }
+.contact-intro,.contact-form-intro { color:#77716f; line-height:1.75; font-size:13px; }
+.contact-intro { margin-bottom:24px; max-width:420px; }
+.contact-detail { display:flex; gap:15px; align-items:flex-start; margin:21px 0; }
+.contact-detail>span { width:42px; height:42px; flex:0 0 42px; display:grid; place-items:center; border-radius:50%; background:#f4e6e6; color:#98616a; font-size:20px; }
+.contact-detail strong { color:#3b2b2a; font-size:13px; }
+.contact-detail p { margin:5px 0 0; color:#77716f; font-size:12px; line-height:1.7; }
+.contact-detail a { color:#98616a; }
+.contact-form-card { padding:27px; }
+.contact-form-card h2 { font:500 26px var(--serif); color:#3b2b2a; margin:0 0 8px; }
+.contact-form-intro { margin-bottom:18px; }
+.contact-form-card form { gap:8px; }
+.contact-form-card label { margin-top:7px; font-size:12px; font-weight:600; color:#514746; }
+.contact-form-card .button { align-self:flex-start; margin-top:10px; cursor:pointer; border:0; }
+.contact-form-card .form-note { font-size:11px; line-height:1.6; margin:7px 0 0; }
+.contact-map-section { width:min(1120px,86%); margin:0 auto; padding:0 0 55px; }
+.contact-map-heading { margin-bottom:18px; }
+.contact-map-heading h2 { font-size:30px; margin-bottom:7px; }
+.contact-map-heading>p:last-child { color:#77716f; font-size:12px; margin-bottom:0; }
+.contact-map-frame { height:330px; overflow:hidden; border-radius:8px; border:1px solid #eee3e0; background:#f7eeeb; }
+.contact-map-frame iframe { display:block; width:100%; height:100%; border:0; }
+.map-open-link { display:inline-block; margin-top:13px; color:#a56c77; font-size:12px; font-weight:700; }
+@media(max-width:800px) {
+ .about-intro,.about-philosophy { grid-template-columns:1fr; gap:26px; }
+ .about-intro { margin-top:30px; margin-bottom:30px; }
+ .about-image-wrap img { height:350px; }
+ .about-values { grid-template-columns:1fr; }
+ .about-philosophy { padding:40px 0; }
+ .contact-main-layout { grid-template-columns:1fr; }
+ .contact-map-section { width:90%; }
+}
+@media(max-width:560px) {
+ .about-values-section { padding:35px 5%; }
+ .about-image-wrap img { height:280px; }
+ .about-philosophy-image img { height:250px; }
+ .contact-main-layout { width:90%; margin:30px auto; }
+ .contact-form-card { padding:21px; }
+ .contact-map-frame { height:270px; }
+}

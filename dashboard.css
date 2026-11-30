@@ -1,0 +1,71 @@
+/* Customer dashboard — single-page layout, no sidebar or banner */
+.customer-dashboard{max-width:1440px;margin:0 auto;padding:44px 5.5% 38px}
+.dashboard-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:27px}
+.dashboard-heading h1{font:500 clamp(32px,3.5vw,45px)/1.15 var(--serif);letter-spacing:-1px;margin:0 0 8px}
+.dashboard-heading .eyebrow{color:#b46f80;margin-bottom:10px}
+.dashboard-subtitle{color:var(--muted);margin:0;font-size:13px}
+.dashboard-grid{display:grid;grid-template-columns:1.08fr 1fr;gap:22px}
+.dash-card{min-width:0;background:#fffdfa;border:1px solid #eee3df;border-radius:14px;padding:25px 26px;box-shadow:0 4px 18px rgba(38,24,24,.025)}
+.profile-card{background:linear-gradient(130deg,#fbf0ee,#fffaf7)}
+.card-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:23px}
+.card-heading h2{font:500 25px/1.2 var(--serif);letter-spacing:-.4px;margin:0}
+.text-button{border:0;background:#f6e2e5;color:#b44e70;border-radius:24px;padding:10px 17px;font:500 12px var(--sans);cursor:pointer}
+.profile-content{display:flex;align-items:center;gap:23px}
+.avatar-circle{width:94px;height:94px;flex:0 0 94px;border-radius:50%;display:grid;place-items:center;background:#e9cbd0;color:#7e394c;font:500 29px var(--serif);border:4px solid rgba(255,255,255,.85)}
+.profile-details h3{font:500 27px/1.2 var(--serif);margin:0 0 7px}
+.profile-email{color:#797578;margin:0 0 17px;overflow-wrap:anywhere}
+.profile-meta{display:flex;align-items:center;gap:10px;color:#686267;margin:9px 0;font-size:12px}
+.profile-meta span{width:17px;color:#9f6474;font-size:16px;text-align:center}
+.profile-footnote{margin:22px 0 0;padding-top:14px;border-top:1px solid #eadbd8;color:#8b8181;font-size:11px}
+.profile-edit-form{margin-top:22px;padding-top:18px;border-top:1px solid #eadbd8}
+.profile-edit-form[hidden]{display:none}
+.profile-edit-form label,.form-card label{display:block;margin:13px 0 7px;font-size:12px;font-weight:600}
+.profile-edit-form input{width:100%;border:1px solid #e7d9d5;border-radius:8px;padding:12px;font:13px var(--sans);background:#fffdfa}
+.form-actions{display:flex;gap:10px;margin-top:15px}
+.button-light{background:#f4ece9;color:#4f4545}
+.count-pill{display:inline-flex;min-width:27px;height:27px;align-items:center;justify-content:center;padding:0 8px;background:#f7e8e8;color:#b46f80;border-radius:20px;font-size:11px}
+.appointment-feature{display:flex;gap:18px;align-items:center;padding:4px 0 12px}
+.appointment-date{width:76px;height:91px;flex:0 0 76px;border-radius:11px;background:#f7e5e5;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#a64d69}
+.appointment-date strong{font:500 35px/1 var(--serif)}
+.appointment-date span{font-size:12px;margin-top:7px;text-transform:uppercase;letter-spacing:1px}
+.appointment-details h3{font-size:15px;margin:0 0 8px;font-weight:600}
+.appointment-details p{margin:5px 0;color:#777178;font-size:12px}
+.status-pill{display:inline-flex;align-items:center;border-radius:20px;padding:6px 10px;font-size:10px;white-space:nowrap;background:#f4e8d9;color:#94692e}
+.appointment-details .status-pill{margin-top:7px}
+.status-pending{background:#f8edda;color:#946b2f}
+.status-confirmed{background:#e5f2e8;color:#39764a}
+.status-completed{background:#e5f2e8;color:#39764a}
+.status-cancelled{background:#f7e4e4;color:#a94e54}
+.empty-state{text-align:center;padding:13px 12px 5px}
+.empty-icon{display:grid;place-items:center;margin:0 auto 13px;width:45px;height:45px;border-radius:50%;background:#f8e8e8;color:#b56b7e;font-size:23px}
+.empty-state h3{font:500 19px var(--serif);margin:0 0 7px}
+.empty-state p{color:#817980;line-height:1.6;margin:0 auto 15px;max-width:330px;font-size:12px}
+.button-outline-dark{border:1px solid #c8788c;color:#ad5c71;min-height:38px}
+.empty-state.compact{padding:20px 0}
+.empty-state.compact h3{font-size:18px}
+.history-card,.notifications-card{padding-bottom:19px}
+.booking-list{display:flex;flex-direction:column}
+.booking-row{display:flex;align-items:center;gap:13px;padding:14px 0;border-top:1px solid #f0e8e4}
+.booking-row:first-child{border-top:0;padding-top:0}
+.booking-thumb{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;border-radius:9px;background:#f6e8e5;color:#9c6572;font-size:20px}
+.booking-row-main{min-width:0;flex:1}
+.booking-row-main h3{font-size:12px;font-weight:600;margin:0 0 6px}
+.booking-row-main p{color:#817a7d;font-size:11px;margin:0 0 4px}
+.booking-row-main p span{margin:0 5px;color:#c8788c}
+.booking-row-main small{font-size:10px;color:#aaa0a1}
+.booking-row>.status-pill{margin-left:auto}
+.notification-list{display:flex;flex-direction:column}
+.notification-row{display:flex;align-items:flex-start;gap:14px;padding:15px 0;border-top:1px solid #f0e8e4}
+.notification-row:first-child{border-top:0;padding-top:0}
+.notification-icon{width:39px;height:39px;flex:0 0 39px;border-radius:50%;display:grid;place-items:center;background:#f8e8e8;color:#9f5c70;font-size:19px}
+.notification-row>div{flex:1;min-width:0}
+.notification-row h3{font-size:12px;line-height:1.5;font-weight:600;margin:1px 0 5px}
+.notification-row p{font-size:11px;line-height:1.6;color:#817a7d;margin:0}
+.notification-link{display:inline-block;color:#b15c75;font-size:11px;margin-top:6px}
+.dashboard-bottom{display:flex;align-items:center;justify-content:flex-end;gap:10px;padding:20px 2px 0;color:#82787a;font-size:11px}
+.dashboard-bottom a{color:#a8566c}
+.bottom-separator{color:#d8c9c6}
+.sp-alert{padding:12px 15px;margin:0 0 18px;border-radius:8px;background:#eaf4eb;color:#326e40;font-size:12px;line-height:1.5}
+.sp-alert.error{background:#f9e9e8;color:#9e3d46}
+@media(max-width:850px){.customer-dashboard{padding:32px 4%}.dashboard-grid{grid-template-columns:1fr;gap:16px}.dashboard-heading{align-items:flex-start}.dash-card{padding:22px}.dashboard-heading h1{font-size:36px}}
+@media(max-width:520px){.customer-dashboard{padding:25px 4%}.dashboard-heading{flex-direction:column;align-items:stretch;gap:15px}.dashboard-heading>.button{align-self:flex-start}.dash-card{padding:18px;border-radius:11px}.card-heading h2{font-size:22px}.profile-content{align-items:flex-start;gap:14px}.avatar-circle{width:68px;height:68px;flex-basis:68px;font-size:22px}.profile-details h3{font-size:22px}.profile-email{font-size:11px;margin-bottom:12px}.profile-meta{font-size:11px}.appointment-date{width:63px;flex-basis:63px;height:82px}.booking-row{gap:9px}.booking-thumb{width:39px;height:39px;flex-basis:39px}.booking-row>.status-pill{font-size:9px;padding:5px 7px}.dashboard-bottom{justify-content:flex-start;flex-wrap:wrap}.notification-row{gap:10px}}
